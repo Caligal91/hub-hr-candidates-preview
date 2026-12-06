@@ -1,0 +1,541 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Interviews (example)</title><body style="font-family:Poppins,system-ui,sans-serif;margin:0;padding:16px;background:#fbf8f5"><style>
+.hr h2{font:700 24px Poppins,system-ui,sans-serif;margin:0 0 6px}
+.hr h3{font:700 18px Poppins,system-ui,sans-serif;margin:0 0 6px}
+.hr .help{color:#6b625c;font-size:14px;margin:0 0 14px}
+.hr .sub{color:#6b625c;font-size:13.5px}
+.hr .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:14px}
+.hr a.tile{display:block;background:#fff;border:1px solid #eadfd6;border-radius:14px;padding:16px 18px;color:#1F1A17;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.hr a.tile:hover{border-color:#F47A1F}
+.hr .tile i{color:#F47A1F;font-size:22px;margin-bottom:8px;display:block}
+.hr .soon{display:inline-block;background:#FFF1B8;color:#7A5B00;border:1px solid #E6C84F;border-radius:20px;padding:1px 10px;font-size:12px;font-weight:700}
+.hr .note{background:#FFF5E0;border:1px solid #E6C84F;border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 14px}
+.hr ul.ideas{margin:6px 0 0;padding-left:20px}
+.hr ul.ideas li{margin:3px 0}
+</style>
+<style>
+.hr .card{background:#fff;border:1px solid #eadfd6;border-radius:14px;padding:16px 18px;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.hr .flash{background:#E8F6EC;border:1px solid #9BD3AB;border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 14px}
+.hr table.t{width:100%;border-collapse:collapse;font-size:14px}
+.hr table.t th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#6b625c;border-bottom:2px solid #eadfd6;padding:6px 8px}
+.hr table.t td{border-bottom:1px solid #f1e8e0;padding:8px;vertical-align:top}
+.hr table.t tr.void td{color:#9a928b;text-decoration:line-through}
+.hr label{display:block;font-size:13px;font-weight:600;margin:8px 0 2px}
+.hr input[type=text],.hr input[type=date],.hr input[type=email],.hr input[type=number],.hr select,.hr textarea{width:100%;max-width:420px;border:1px solid #d9cdc3;border-radius:8px;padding:7px 9px;font:14px Poppins,system-ui,sans-serif;background:#fff}
+.hr textarea{max-width:100%;min-height:70px}
+.hr .row{display:flex;flex-wrap:wrap;gap:14px}
+.hr .row>div{flex:1 1 200px}
+.hr .btn{display:inline-block;background:#F47A1F;color:#fff;border:0;border-radius:8px;padding:8px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.hr .btn.ghost{background:#fff;color:#1F1A17;border:1px solid #d9cdc3}
+.hr .pill{display:inline-block;border-radius:20px;padding:1px 10px;font-size:12px;font-weight:700;border:1px solid transparent;white-space:nowrap}
+.hr .pill.red{background:#FDE7E4;color:#9C2A1B;border-color:#F2B1A8}
+.hr .pill.amber{background:#FFF1B8;color:#7A5B00;border-color:#E6C84F}
+.hr .pill.green{background:#E8F6EC;color:#1E6B34;border-color:#9BD3AB}
+.hr .pill.grey{background:#F1EEEB;color:#5a524c;border-color:#d9cdc3}
+.hr .stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.hr .stats a{background:#fff;border:1px solid #eadfd6;border-radius:12px;padding:8px 14px;color:#1F1A17;text-decoration:none;min-width:110px}
+.hr .stats a b{display:block;font-size:22px}
+.hr .stats a:hover{border-color:#F47A1F}
+.hr .bar{height:10px;background:#f1e8e0;border-radius:6px;overflow:hidden;min-width:120px}
+.hr .bar i{display:block;height:100%}
+.hr code.link{display:block;background:#f7f2ee;border-radius:8px;padding:6px 8px;font-size:12px;word-break:break-all;margin-top:4px}
+.hr .conf{font-size:12px;color:#8a1f11;font-weight:700;letter-spacing:.03em;margin:0 0 6px}
+.hr details summary{cursor:pointer;font-weight:600;font-size:14px}
+</style>
+
+<style>
+.hr .iv-tabs{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 12px}
+.hr .iv-tabs a{border:1px solid #d9cdc3;background:#fff;color:#1F1A17;border-radius:20px;padding:5px 14px;text-decoration:none;font-weight:600;font-size:14px}
+.hr .iv-tabs a.on{background:#F47A1F;border-color:#F47A1F;color:#fff}
+.hr .iv-key{display:inline-flex;align-items:center;gap:6px;font-size:13px;margin-left:8px}
+.hr .iv-key i{width:12px;height:12px;border-radius:3px;display:inline-block}
+.hr .iv-h{background:#F47A1F}.hr .iv-a{background:#2C7BB6}
+.hr .iv-cal{display:grid;grid-template-columns:52px repeat(7,1fr);border:1px solid #eadfd6;border-radius:12px;overflow:hidden;background:#fff;font-size:13px}
+.hr .iv-head{padding:6px 4px;text-align:center;font-weight:700;border-bottom:2px solid #eadfd6;background:#faf6f2}
+.hr .iv-head.today{background:#FFF1B8}
+.hr .iv-head span{display:block;font-weight:400;color:#6b625c;font-size:12px}
+.hr .iv-times{position:relative}
+.hr .iv-times div{position:absolute;right:6px;font-size:11px;color:#6b625c;transform:translateY(-7px)}
+.hr .iv-col{position:relative;border-left:1px solid #f1e8e0}
+.hr .iv-slot{display:block;height:28px;border-top:1px solid #f6efe9;text-decoration:none}
+.hr .iv-slot:nth-child(2n+1){border-top:1px solid #eadfd6}
+.hr .iv-slot:hover{background:#FFF5E0}
+.hr .iv-ev{position:absolute;border-radius:6px;padding:2px 5px;color:#fff;font-size:11.5px;line-height:1.25;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.hr .iv-ev b{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hr .iv-ev.done{opacity:.55}
+.hr .iv-ev form{display:inline;margin:0}
+.hr .iv-ev button{background:rgba(255,255,255,.25);border:0;color:#fff;border-radius:4px;font-size:10.5px;padding:0 5px;cursor:pointer}
+.hr .iv-ev a.l{color:#fff;text-decoration:underline}
+@media(max-width:800px){.hr .iv-cal{overflow-x:auto;display:block}}
+</style>
+<div class="hr">
+<div class="d-flex align-items-center" style="gap:12px;flex-wrap:wrap"><h2 style="flex:1">Interviews</h2><a class="btn ghost" href="/hr/candidates">Candidates</a></div>
+<p class="help">Hannah and Andrew book interviews here. Click an empty time on the calendar to start a booking. Nothing is sent to the candidate: tell them the time yourself.</p>
+<div class="flash">This is an example with made-up names. Nothing here is saved.</div>
+
+<div class="iv-tabs">
+<a href="#" class="on">Hannah and Andrew</a>
+<a href="#" class="">Hannah</a>
+<a href="#" class="">Andrew</a>
+<span class="iv-key"><i class="iv-h"></i>Hannah</span><span class="iv-key"><i class="iv-a"></i>Andrew</span>
+</div>
+
+<div class="iv-tabs">
+<a href="#">&larr; Previous week</a>
+<a href="#">This week</a>
+<a href="#">Next week &rarr;</a>
+<b style="margin-left:6px">7 Dec – 13 Dec 2026 (example)</b>
+</div>
+
+
+<div class="iv-cal">
+<div class="iv-head"></div>
+<div class="iv-head today">Mon<span>7 Dec</span></div><div class="iv-head ">Tue<span>8 Dec</span></div><div class="iv-head ">Wed<span>9 Dec</span></div><div class="iv-head ">Thu<span>10 Dec</span></div><div class="iv-head ">Fri<span>11 Dec</span></div><div class="iv-head ">Sat<span>12 Dec</span></div><div class="iv-head ">Sun<span>13 Dec</span></div>
+<div class="iv-times" style="height:672px">
+<div style="top:0px">7 am</div><div style="top:56px">8 am</div><div style="top:112px">9 am</div><div style="top:168px">10 am</div><div style="top:224px">11 am</div><div style="top:280px">12 pm</div><div style="top:336px">1 pm</div><div style="top:392px">2 pm</div><div style="top:448px">3 pm</div><div style="top:504px">4 pm</div><div style="top:560px">5 pm</div><div style="top:616px">6 pm</div>
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+<div class="iv-ev iv-h " style="top:112px;height:26px;left:calc(0% + 1px);width:calc(50% - 3px)" title="Candidate A with Hannah, 9:00–9:30 am, Phone interview">
+<b>Candidate A</b>9:00–9:30 am
+
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+<div class="iv-ev iv-a " style="top:168px;height:54px;left:calc(50% + 1px);width:calc(50% - 3px)" title="Candidate B with Andrew, 10:00–11:00 am, Zoom interview with HR">
+<b>Candidate B</b>10:00–11:00 am
+<br><a class="l" href="https://zoom.us/j/123" target="_blank" rel="noopener">link</a>
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+<div class="iv-ev iv-h " style="top:336px;height:26px;left:calc(0% + 1px);width:calc(50% - 3px)" title="Candidate C with Hannah, 1:00–1:30 pm, Phone interview">
+<b>Candidate C</b>1:00–1:30 pm
+
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+<div class="iv-ev iv-a " style="top:364px;height:40px;left:calc(50% + 1px);width:calc(50% - 3px)" title="Candidate D with Andrew, 1:30–2:15 pm, Phone interview">
+<b>Candidate D</b>1:30–2:15 pm
+
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+<div class="iv-ev iv-h " style="top:224px;height:54px;left:calc(0% + 1px);width:calc(50% - 3px)" title="Candidate E with Hannah, 11:00 am–12:00 pm, Zoom interview with HR">
+<b>Candidate E</b>11:00 am–12:00 pm
+<br><a class="l" href="https://zoom.us/j/123" target="_blank" rel="noopener">link</a>
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+<div class="iv-ev iv-a " style="top:448px;height:26px;left:calc(50% + 1px);width:calc(50% - 3px)" title="Candidate F with Andrew, 3:00–3:30 pm, Phone interview">
+<b>Candidate F</b>3:00–3:30 pm
+
+<br><form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Done</button></form> <form onsubmit="alert('Example only: nothing is saved here.');return false"><button>Cancel</button></form>
+</div>
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+<div class="iv-ev iv-h done" style="top:140px;height:26px;left:calc(0% + 1px);width:calc(50% - 3px)" title="Candidate G with Hannah, 9:30–10:00 am, Phone interview">
+<b>Candidate G</b>9:30–10:00 am
+
+<br>Done
+</div>
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+</div>
+
+<div class="iv-col" style="height:672px">
+
+<a class="iv-slot" title="Book 07:00" href="#"></a>
+
+<a class="iv-slot" title="Book 07:30" href="#"></a>
+
+<a class="iv-slot" title="Book 08:00" href="#"></a>
+
+<a class="iv-slot" title="Book 08:30" href="#"></a>
+
+<a class="iv-slot" title="Book 09:00" href="#"></a>
+
+<a class="iv-slot" title="Book 09:30" href="#"></a>
+
+<a class="iv-slot" title="Book 10:00" href="#"></a>
+
+<a class="iv-slot" title="Book 10:30" href="#"></a>
+
+<a class="iv-slot" title="Book 11:00" href="#"></a>
+
+<a class="iv-slot" title="Book 11:30" href="#"></a>
+
+<a class="iv-slot" title="Book 12:00" href="#"></a>
+
+<a class="iv-slot" title="Book 12:30" href="#"></a>
+
+<a class="iv-slot" title="Book 13:00" href="#"></a>
+
+<a class="iv-slot" title="Book 13:30" href="#"></a>
+
+<a class="iv-slot" title="Book 14:00" href="#"></a>
+
+<a class="iv-slot" title="Book 14:30" href="#"></a>
+
+<a class="iv-slot" title="Book 15:00" href="#"></a>
+
+<a class="iv-slot" title="Book 15:30" href="#"></a>
+
+<a class="iv-slot" title="Book 16:00" href="#"></a>
+
+<a class="iv-slot" title="Book 16:30" href="#"></a>
+
+<a class="iv-slot" title="Book 17:00" href="#"></a>
+
+<a class="iv-slot" title="Book 17:30" href="#"></a>
+
+<a class="iv-slot" title="Book 18:00" href="#"></a>
+
+<a class="iv-slot" title="Book 18:30" href="#"></a>
+
+
+</div>
+
+</div>
+
+<div class="card" id="book" style="margin-top:16px">
+<h3>Book an interview</h3>
+<form onsubmit="alert('Example only: nothing is saved here.');return false">
+<div class="row">
+<div><label>Candidate</label><input type="text" name="name" list="iv-names" required maxlength="120" value="" placeholder="Pick from the list or type a name"><datalist id="iv-names"><option value="Candidate A"><option value="Candidate B"></datalist></div>
+<div><label>Who interviews</label><select name="interviewer" required><option value="">Choose…</option><option value="hannah" >Hannah</option><option value="andrew" >Andrew</option></select></div>
+<div><label>Type</label><select name="kind"><option value="phone">Phone interview</option><option value="zoom_hr">Zoom interview with HR</option><option value="zoom_training">Zoom interview with training</option><option value="other">Other</option></select></div>
+</div>
+<div class="row">
+<div><label>Date</label><input type="date" name="date" required value=""></div>
+<div><label>Start time (Sydney)</label><input type="time" name="time" required step="900" value=""></div>
+<div><label>Length</label><select name="minutes"><option value="20">20 minutes</option><option value="30" selected>30 minutes</option><option value="45">45 minutes</option><option value="60">1 hour</option><option value="90">1.5 hours</option></select></div>
+</div>
+<div class="row">
+<div><label>Zoom link or phone number (optional)</label><input type="text" name="link" maxlength="300"></div>
+<div><label>Note (optional)</label><input type="text" name="note" maxlength="500"></div>
+</div>
+<p style="margin-top:12px"><button class="btn" type="submit">Book interview</button></p>
+</form>
+</div>
+
+<div class="card">
+<h3>Coming up (next 14 days)</h3>
+
+<table class="t"><tr><th>When</th><th>Candidate</th><th>With</th><th>Type</th><th>Details</th></tr>
+<tr><td>Mon 7 Dec, 9:00 am</td><td>Candidate A</td><td><span class="pill amber">Hannah</span></td><td>Phone interview</td><td></td></tr><tr><td>Mon 7 Dec, 9:00 am</td><td>Candidate B</td><td><span class="pill grey">Andrew</span></td><td>Zoom interview with HR</td><td>https://zoom.us/j/123</td></tr>
+</table>
+
+</div>
+</div>
