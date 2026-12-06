@@ -1,0 +1,220 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Journey (example)</title><body style="font-family:Poppins,system-ui,sans-serif;margin:0;padding:16px;background:#fbf8f5"><div style="background:#1F1A17;color:#fff;padding:8px 16px;font:14px system-ui;margin:-16px -16px 16px">Example only, made-up person. Nothing is saved or sent. &nbsp; <a style="color:#F9B26B" href="journey-pulse.html">Pre-screener step</a> · <a style="color:#F9B26B" href="journey-offer.html">Offer step</a> · <a style="color:#F9B26B" href="journey-docs.html">Documents step</a> · <a style="color:#F9B26B" href="interviews.html">Interviews calendar</a></div><style>
+.hr h2{font:700 24px Poppins,system-ui,sans-serif;margin:0 0 6px}
+.hr h3{font:700 18px Poppins,system-ui,sans-serif;margin:0 0 6px}
+.hr .help{color:#6b625c;font-size:14px;margin:0 0 14px}
+.hr .sub{color:#6b625c;font-size:13.5px}
+.hr .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:14px}
+.hr a.tile{display:block;background:#fff;border:1px solid #eadfd6;border-radius:14px;padding:16px 18px;color:#1F1A17;text-decoration:none;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.hr a.tile:hover{border-color:#F47A1F}
+.hr .tile i{color:#F47A1F;font-size:22px;margin-bottom:8px;display:block}
+.hr .soon{display:inline-block;background:#FFF1B8;color:#7A5B00;border:1px solid #E6C84F;border-radius:20px;padding:1px 10px;font-size:12px;font-weight:700}
+.hr .note{background:#FFF5E0;border:1px solid #E6C84F;border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 14px}
+.hr ul.ideas{margin:6px 0 0;padding-left:20px}
+.hr ul.ideas li{margin:3px 0}
+</style>
+<style>
+.hr .card{background:#fff;border:1px solid #eadfd6;border-radius:14px;padding:16px 18px;margin:0 0 16px;box-shadow:0 4px 14px rgba(0,0,0,.04)}
+.hr .flash{background:#E8F6EC;border:1px solid #9BD3AB;border-radius:10px;padding:10px 14px;font-size:14px;margin:0 0 14px}
+.hr table.t{width:100%;border-collapse:collapse;font-size:14px}
+.hr table.t th{text-align:left;font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#6b625c;border-bottom:2px solid #eadfd6;padding:6px 8px}
+.hr table.t td{border-bottom:1px solid #f1e8e0;padding:8px;vertical-align:top}
+.hr table.t tr.void td{color:#9a928b;text-decoration:line-through}
+.hr label{display:block;font-size:13px;font-weight:600;margin:8px 0 2px}
+.hr input[type=text],.hr input[type=date],.hr input[type=email],.hr input[type=number],.hr select,.hr textarea{width:100%;max-width:420px;border:1px solid #d9cdc3;border-radius:8px;padding:7px 9px;font:14px Poppins,system-ui,sans-serif;background:#fff}
+.hr textarea{max-width:100%;min-height:70px}
+.hr .row{display:flex;flex-wrap:wrap;gap:14px}
+.hr .row>div{flex:1 1 200px}
+.hr .btn{display:inline-block;background:#F47A1F;color:#fff;border:0;border-radius:8px;padding:8px 16px;font:600 14px Poppins,system-ui,sans-serif;cursor:pointer;text-decoration:none}
+.hr .btn.ghost{background:#fff;color:#1F1A17;border:1px solid #d9cdc3}
+.hr .pill{display:inline-block;border-radius:20px;padding:1px 10px;font-size:12px;font-weight:700;border:1px solid transparent;white-space:nowrap}
+.hr .pill.red{background:#FDE7E4;color:#9C2A1B;border-color:#F2B1A8}
+.hr .pill.amber{background:#FFF1B8;color:#7A5B00;border-color:#E6C84F}
+.hr .pill.green{background:#E8F6EC;color:#1E6B34;border-color:#9BD3AB}
+.hr .pill.grey{background:#F1EEEB;color:#5a524c;border-color:#d9cdc3}
+.hr .stats{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 14px}
+.hr .stats a{background:#fff;border:1px solid #eadfd6;border-radius:12px;padding:8px 14px;color:#1F1A17;text-decoration:none;min-width:110px}
+.hr .stats a b{display:block;font-size:22px}
+.hr .stats a:hover{border-color:#F47A1F}
+.hr .bar{height:10px;background:#f1e8e0;border-radius:6px;overflow:hidden;min-width:120px}
+.hr .bar i{display:block;height:100%}
+.hr code.link{display:block;background:#f7f2ee;border-radius:8px;padding:6px 8px;font-size:12px;word-break:break-all;margin-top:4px}
+.hr .conf{font-size:12px;color:#8a1f11;font-weight:700;letter-spacing:.03em;margin:0 0 6px}
+.hr details summary{cursor:pointer;font-weight:600;font-size:14px}
+</style>
+
+<style>
+.hr .tl{display:flex;gap:6px;overflow-x:auto;margin:0 0 16px;padding-bottom:8px}
+.hr .tl .it{flex:1 0 140px;max-width:200px;border:2px solid #eadfd6;border-radius:12px;padding:8px 10px;background:#fff;text-decoration:none;color:#1F1A17}
+.hr .tl .it.done{border-color:#3CAA5C;background:#F1FAF4}
+.hr .tl .it.now{border-color:#F4A300;background:#FFF8E6}
+.hr .tl .it.sel{box-shadow:0 0 0 3px #F47A1F33}
+.hr .tl .dot{display:inline-block;width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid #d8d2cc;text-align:center;line-height:18px;font-size:12px;font-weight:700;color:#888;margin-bottom:4px}
+.hr .tl .it.done .dot{background:#3CAA5C;border-color:#3CAA5C;color:#fff}
+.hr .tl .it.now .dot{background:#F4A300;border-color:#F4A300;color:#fff}
+.hr .tl b{display:block;font-size:13px;line-height:1.25}
+.hr .tl .d{display:block;font-size:11.5px;color:#6b625c}
+.hr .nowcard{background:#FFF8E6;border:2px solid #F4A300;border-radius:14px;padding:18px 22px;margin:0 0 16px}
+.hr .nowcard.fin{background:#F1FAF4;border-color:#3CAA5C}
+.hr .nowcard h3{font-size:20px}
+.hr .bigb{display:inline-block;font:700 17px Poppins,system-ui,sans-serif;padding:12px 26px;border-radius:12px;border:0;background:#F47A1F;color:#fff;cursor:pointer;text-decoration:none}
+.hr .bigb:hover{background:#d96a14;color:#fff}
+.hr .bigb.alt{background:#fff;color:#444;border:2px solid #d9cdc2}
+.hr .acts{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:12px}
+.hr .acts form{margin:0}
+.hr .tl .it.skip{border-color:#bbb;background:#f4f2f0}
+.hr .tl .it.skip .dot{background:#999;border-color:#999;color:#fff}
+.hr .actbox{background:#fff;border:2px solid #F47A1F55;border-radius:12px;padding:14px 16px;margin:0 0 14px}
+.hr .actbox h4{font-size:16px;margin:0 0 6px}
+.hr .actbox .g{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0}
+.hr .actbox .g>div{flex:1 1 200px}
+.hr .actbox textarea{width:100%;min-height:200px}
+.hr .actbox .sent{background:#F1FAF4;border:1px solid #3CAA5C66;border-radius:8px;padding:6px 10px;margin:0 0 8px;font-size:13px}
+.hr .actbox details{margin-top:8px;font-size:13px}
+.hr .actbox pre{white-space:pre-wrap;font:inherit;background:#faf6f2;border-radius:8px;padding:8px 10px;margin:6px 0 0}
+.hr .skipbox{margin-top:14px;border-top:1px dashed #d9cdc2;padding-top:10px}
+.hr .skipbox summary{cursor:pointer;font-weight:600;color:#6b625c}
+</style>
+
+<div class="hr">
+<div class="d-flex align-items-center" style="gap:12px;flex-wrap:wrap"><h2 style="flex:1">Jamie Example <small style="font-size:14px;color:#6b625c">&middot; Contractor · Speech pathologist</small></h2><a class="btn ghost" href="#">&larr; All candidates</a></div>
+<p class="help">Step 8 of 12. Do what the card says, then press the big button to move to the next step. Contact: jamie@example.com · 0400 000 000.</p>
+
+
+<div class="tl">
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Resume check (dashboard)</b>
+<span class="d">Done 7 Dec, 9:00 am</span>
+</a>
+
+<a class="it skip" href="#">
+<span class="dot">–</span><b>Phone interview</b>
+<span class="d">Skipped 7 Dec, 9:00 am</span>
+</a>
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Pioneers Pulse pre-screener</b>
+
+</a>
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Zoom interview with HR</b>
+
+</a>
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Zoom interview with training</b>
+
+</a>
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Dummy lesson approval</b>
+
+</a>
+
+<a class="it done" href="#">
+<span class="dot">✓</span><b>Reference checks</b>
+
+</a>
+
+<a class="it now" href="#">
+<span class="dot">8</span><b>Send offer of engagement email</b>
+<span class="d">You are here</span>
+</a>
+
+<a class="it " href="#">
+<span class="dot">9</span><b>Send contractor agreement</b>
+
+</a>
+
+<a class="it " href="#">
+<span class="dot">10</span><b>Send an email for documents needed</b>
+
+</a>
+
+<a class="it " href="#">
+<span class="dot">11</span><b>Contract received</b>
+
+</a>
+
+<a class="it " href="#">
+<span class="dot">12</span><b>Send contractor to training</b>
+
+</a>
+
+</div>
+
+
+
+<div class="nowcard">
+<h3>Now: 8. Send offer of engagement email</h3>
+<p style="margin:0 0 8px">Email the candidate the offer of engagement.</p>
+
+
+<div class="actbox">
+<p class="sub" style="margin:0 0 8px">Test site: emails only go to Pioneers addresses and texts are switched off. On the live site they reach the candidate.</p>
+
+
+
+<h4>Email the offer</h4>
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false">
+<input type="hidden" name="kind" value="offer">
+<div class="g">
+<div><label>Email</label><input type="email" name="email" value="jamie@example.com" maxlength="160" placeholder="candidate@email.com"></div>
+<div><label>Mobile (for the text)</label><input type="text" name="phone" value="0400 000 000" maxlength="40" placeholder="04xx xxx xxx"></div>
+</div>
+<label>Subject</label><input type="text" name="subject" value="Your offer to join Pioneers Tutoring" maxlength="200">
+<label>Message (you can change it)</label>
+<textarea name="body">Hi Jamie,
+
+Thank you for your time with us. We are pleased to offer you a contractor position with Pioneers Tutoring.
+
+[[Add the details of the offer here: role, start date, rate, hours. Delete this line.]]
+
+Next we will send you your contractor agreement to sign, and a list of the documents we need from you. If you have any questions, just reply to this email.
+
+Kind regards,
+HR
+Pioneers Tutoring HR</textarea>
+<p style="margin:6px 0"><label style="font-weight:400"><input type="checkbox" name="sms" value="1" checked> Also text them to say it is in their inbox</label></p>
+<button class="bigb" type="submit">Send offer</button>
+</form>
+
+
+</div>
+
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false">
+<label>Note (optional)</label>
+<input type="text" name="note" maxlength="500" placeholder="Anything to remember about this step">
+<div class="acts">
+<button class="bigb" type="submit">Done, next step</button>
+<button class="bigb alt" type="submit" formaction="/hr/onboarding/abc/back" formnovalidate onclick="return confirm('Go back to step 7?')">Back one step</button>
+</div>
+</form>
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false">
+<details><summary>Skip this step</summary>
+<label>Why are you skipping it? (needed)</label>
+<input type="text" name="note" maxlength="500" required minlength="3" placeholder="For example: they were referred by a colleague we know">
+<div class="acts"><button class="bigb alt" type="submit" onclick="return confirm('Skip step 8?')">Skip step, save my note</button></div>
+</details>
+</form>
+</div>
+
+<div class="card">
+<div class="acts" style="margin:0">
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false">
+<select name="stage" style="max-width:280px"><option value="0">1. Resume check (dashboard)</option><option value="1">2. Phone interview</option><option value="2">3. Pioneers Pulse pre-screener</option><option value="3">4. Zoom interview with HR</option><option value="4">5. Zoom interview with training</option><option value="5">6. Dummy lesson approval</option><option value="6">7. Reference checks</option><option value="7" selected>8. Send offer of engagement email</option><option value="8">9. Send contractor agreement</option><option value="9">10. Send an email for documents needed</option><option value="10">11. Contract received</option><option value="11">12. Send contractor to training</option></select>
+<button class="btn ghost" type="submit">Jump to this step</button></form>
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false"><input type="hidden" name="outcome" value="active"><button class="btn ghost" type="submit">Make Active now</button></form>
+<form onsubmit="alert('Example only: nothing is saved or sent here.');return false"><input type="hidden" name="outcome" value="left"><button class="btn ghost" type="submit">Not going ahead</button></form>
+</div>
+<p class="sub" style="margin:8px 0 0">Jump is for steps done outside the Hub. Finishing makes them Active on the rating register and the People tab.</p>
+</div>
+
+
+<div class="card"><details><summary>What has been done (1)</summary>
+<table class="t">
+<tr><td style="width:150px">7 Dec, 9:00 am</td><td>HR</td><td>Skipped step 2: Phone interview — Referred</td></tr>
+</table></details></div>
+
+</div>
